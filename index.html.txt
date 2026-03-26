@@ -28,3 +28,8 @@
 <script src="script.js"></script>
 </body>
 </html>
+<div class="product">
+  <h2>Product Name</h2>
+  <p>Rs. 1000</p>
+  <button onclick="addToCart('Product Name', 1000)">Add to Cart</button>
+</div>
